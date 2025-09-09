@@ -1,0 +1,161 @@
+body {
+    background-color: rgb(243, 213, 115);
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  .main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 100px auto 40px auto;
+    border-radius: 30px;
+    background-color: rgba(255, 255, 255, 0.979);
+    padding: 20px;
+  }
+  
+  /* Navbar */
+  .Navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    position: relative;
+  }
+  
+  .nav1,
+  .nav2,
+  .nav3 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  
+  .logo {
+    height: 30px;
+  }
+  
+  h2 {
+    font-size: 20px;
+  }
+  
+  button.one {
+    font-size: 11px;
+    color: white;
+    border-radius: 9px;
+    border: none;
+    background-image: linear-gradient(to right, orange, rgb(226, 44, 80));
+    padding: 5px 10px;
+  }
+  
+  button.two {
+    padding: 12px 18px;
+    color: white;
+    background-color: rgb(102, 154, 250);
+    border: none;
+    border-radius: 5px;
+  }
+  
+  /* Hero Section */
+  section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px 20px;
+  }
+  
+  .main2 {
+    flex: 1 1 300px;
+  }
+  
+  h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+  
+  p {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 20px;
+  }
+  
+  input[type="email"] {
+    width: 100%;
+    max-width: 250px;
+    height: 40px;
+    margin-bottom: 10px;
+    padding: 0 10px;
+  }
+  
+  .image {
+    max-width: 100%;
+    height: auto;
+    flex: 1 1 300px;
+  }
+  
+  /* Footer */
+  footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+    color: gray;
+  }
+  
+  .end,
+  .end2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .logo2,
+  .logo3 {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .last {
+    font-size: 13px;
+  }
+  
+  /* 📱 Mobile Responsiveness */
+  @media (max-width: 768px) {
+    .Navbar {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+  
+    section {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    input[type="email"],
+    button.two {
+      width: 100%;
+    }
+  
+    footer {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 15px;
+    }
+  
+    .end2 {
+      margin-left: 0;
+    }
+  }
+  
